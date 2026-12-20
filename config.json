@@ -1,16 +1,17 @@
 {
-  "mapping_confirmed": false,
+  "mapping_confirmed": true,
   "unit_embeds": [
-    "UnitType"
+    "UnitType",
+    "IsVacant",
+    "CurrentMarketRent",
+    "Images"
   ],
   "mapping": {
     "vacant": [
-      "IsVacant",
-      "Vacant"
+      "IsVacant"
     ],
     "available_date": [
-      "AvailableDate",
-      "ReadyDate"
+      "AvailableDate"
     ],
     "beds": [
       "Bedrooms",
@@ -21,12 +22,10 @@
       "UnitType.Bathrooms"
     ],
     "sqft": [
-      "SquareFootage",
-      "UnitType.SquareFootage"
+      "SquareFootage"
     ],
     "rent": [
-      "MarketRent",
-      "UnitType.MarketRent"
+      "CurrentMarketRent.Amount"
     ],
     "floorplan": [
       "UnitType.Name"
@@ -42,5 +41,5 @@
       "application_url": "https://apply.weimark.com/rental/hrmuvfuu"
     }
   },
-  "probe": true
+  "probe": false
 }

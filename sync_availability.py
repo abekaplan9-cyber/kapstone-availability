@@ -166,6 +166,7 @@ def main() -> None:
 
     now = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
     by_name = {p.get("Name"): p.get("PropertyID") for p in props}
+    summary: dict = {}
     for slug, site in CONFIG["properties"].items():
         pid = by_name.get(site["rm_name"])
         rows = [u for u in units if u.get("PropertyID") == pid]
@@ -179,7 +180,16 @@ def main() -> None:
             "units": sorted(listed, key=lambda x: str(x["unit"])),
         }
         (DATA / f"{slug}.json").write_text(json.dumps(out, indent=1))
+        summary[slug] = {
+            "unitsInRentManager": len(rows),
+            "vacant": sum(1 for u in rows if u.get("IsVacant") is True),
+            "listed": len(listed),
+            "listedWithRent": sum(1 for x in listed if x["rent"]),
+            "unitsWithPhotos": sum(1 for u in rows if u.get("Images")),
+            "floorPlans": sorted({str(first(u, "UnitType.Name") or "") for u in rows} - {""}),
+        }
         print(f"{slug}: {'live' if live else 'pending'}, {len(rows)} units in Rent Manager, {len(listed)} listed")
+    (DATA / "summary.json").write_text(json.dumps({"updatedAt": now, "properties": summary}, indent=1))
 
 
 if __name__ == "__main__":
