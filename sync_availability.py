@@ -1,0 +1,158 @@
+"""Publish available units and rents from Rent Manager for the property websites.
+
+Signs in to Rent Manager with the read-only WebsiteAPI user (RM_USERNAME / RM_PASSWORD
+from GitHub secrets, never printed), reads properties and units, and writes one public
+JSON file per property under data/. The websites load these files.
+
+Only unit-level marketing facts are written: unit number, bedrooms, bathrooms, square
+feet, rent and the date it is available. No tenant, lease or account data is read or
+written.
+
+Until the field mapping below is confirmed against Kapstone's Rent Manager, each file
+is written with status "pending", which the websites treat as "no live listings yet".
+Every run also writes data/fields.json: the names of the fields Rent Manager returns
+(names only, no values), so the mapping can be checked.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import json
+import os
+import sys
+from pathlib import Path
+
+import requests
+
+BASE = "https://kapstone.api.rentmanager.com"
+ROOT = Path(__file__).resolve().parent
+DATA = ROOT / "data"
+CONFIG = json.loads((ROOT / "config.json").read_text())
+
+
+def sign_in() -> str:
+    user, pw = os.environ.get("RM_USERNAME"), os.environ.get("RM_PASSWORD")
+    if not user or not pw:
+        sys.exit("RM_USERNAME / RM_PASSWORD are not set.")
+    r = requests.post(f"{BASE}/Authentication/AuthorizeUser",
+                      json={"Username": user, "Password": pw}, timeout=30)
+    if r.status_code != 200:
+        sys.exit(f"Rent Manager sign-in failed: HTTP {r.status_code}")
+    return r.json() if r.text.startswith('"') else r.text.strip()
+
+
+def sign_out(s: requests.Session) -> None:
+    tok = s.headers.get("X-RM12Api-ApiToken")
+    if tok:
+        s.post(f"{BASE}/Authentication/DeAuthorize", params={"token": tok}, timeout=30)
+
+
+def get_all(s: requests.Session, path: str, **params) -> list[dict]:
+    rows, page = [], 1
+    while True:
+        r = s.get(f"{BASE}/{path}", params=dict(params, pageSize=500, pageNumber=page), timeout=120)
+        if r.status_code == 204:
+            return rows
+        r.raise_for_status()
+        batch = r.json()
+        rows += batch
+        if len(batch) < 500:
+            return rows
+        page += 1
+
+
+def try_get(s: requests.Session, path: str, **params):
+    """Return (rows, error) without raising, for optional reads."""
+    try:
+        return get_all(s, path, **params), None
+    except requests.HTTPError as e:
+        return None, f"HTTP {e.response.status_code}"
+    except Exception as e:  # noqa: BLE001
+        return None, type(e).__name__
+
+
+def field_names(rows) -> dict:
+    """Field names and value types only, never values."""
+    out: dict = {}
+    for row in rows or []:
+        for k, v in row.items():
+            if isinstance(v, dict):
+                out.setdefault(k, {}).update({kk: type(vv).__name__ for kk, vv in v.items()})
+            elif isinstance(v, list):
+                inner = out.setdefault(k, {"_list": True})
+                for item in v[:3]:
+                    if isinstance(item, dict):
+                        inner.update({kk: type(vv).__name__ for kk, vv in item.items()})
+            else:
+                out.setdefault(k, type(v).__name__)
+    return out
+
+
+def first(d: dict, *keys):
+    for k in keys:
+        cur = d
+        for part in k.split("."):
+            cur = cur.get(part) if isinstance(cur, dict) else None
+        if cur not in (None, ""):
+            return cur
+    return None
+
+
+def to_unit(u: dict, mapping: dict) -> dict | None:
+    """Turn a Rent Manager unit into the website's unit format, or None if not available."""
+    vac = first(u, *mapping["vacant"])
+    if vac is not True:
+        return None
+    avail = first(u, *mapping["available_date"])
+    return {
+        "unit": u.get("Name"),
+        "beds": first(u, *mapping["beds"]),
+        "baths": first(u, *mapping["baths"]),
+        "sqft": first(u, *mapping["sqft"]),
+        "rent": first(u, *mapping["rent"]),
+        "floorplan": first(u, *mapping["floorplan"]),
+        "availableDate": (str(avail)[:10] if avail else None),
+        "marketable": True,
+        "status": "available",
+    }
+
+
+def main() -> None:
+    DATA.mkdir(exist_ok=True)
+    s = requests.Session()
+    s.headers["X-RM12Api-ApiToken"] = sign_in()
+    try:
+        props = get_all(s, "Properties", fields="PropertyID,Name,ShortName")
+        units, err = try_get(s, "Units", embeds=",".join(CONFIG["unit_embeds"]))
+        if units is None:
+            print(f"Units with embeds not readable ({err}); reading plain units.")
+            units = get_all(s, "Units")
+    finally:
+        sign_out(s)
+
+    (DATA / "fields.json").write_text(json.dumps({
+        "checkedAt": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+        "unitCount": len(units),
+        "unitFields": field_names(units),
+        "propertyNames": sorted(p.get("Name", "") for p in props),
+    }, indent=1, sort_keys=True))
+
+    now = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+    by_name = {p.get("Name"): p.get("PropertyID") for p in props}
+    for slug, site in CONFIG["properties"].items():
+        pid = by_name.get(site["rm_name"])
+        rows = [u for u in units if u.get("PropertyID") == pid]
+        live = CONFIG.get("mapping_confirmed") is True and pid is not None
+        listed = [x for x in (to_unit(u, CONFIG["mapping"]) for u in rows) if x] if live else []
+        out = {
+            "status": "live" if live else "pending",
+            "property": slug,
+            "updatedAt": now,
+            "applicationUrl": site["application_url"],
+            "units": sorted(listed, key=lambda x: str(x["unit"])),
+        }
+        (DATA / f"{slug}.json").write_text(json.dumps(out, indent=1))
+        print(f"{slug}: {'live' if live else 'pending'}, {len(rows)} units in Rent Manager, {len(listed)} listed")
+
+
+if __name__ == "__main__":
+    main()

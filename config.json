@@ -1,0 +1,23 @@
+{
+  "mapping_confirmed": false,
+  "unit_embeds": ["UnitType"],
+  "mapping": {
+    "vacant": ["IsVacant", "Vacant"],
+    "available_date": ["AvailableDate", "ReadyDate"],
+    "beds": ["Bedrooms", "UnitType.Bedrooms"],
+    "baths": ["Bathrooms", "UnitType.Bathrooms"],
+    "sqft": ["SquareFootage", "UnitType.SquareFootage"],
+    "rent": ["MarketRent", "UnitType.MarketRent"],
+    "floorplan": ["UnitType.Name"]
+  },
+  "properties": {
+    "avalon": {
+      "rm_name": "Avalon Apartments",
+      "application_url": "https://apply.weimark.com/rental/ztqsulle"
+    },
+    "petersburg": {
+      "rm_name": "Petersburg Square",
+      "application_url": "https://apply.weimark.com/rental/hrmuvfuu"
+    }
+  }
+}
