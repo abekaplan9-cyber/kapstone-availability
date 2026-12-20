@@ -1,7 +1,261 @@
 {
- "status": "pending",
+ "status": "live",
  "property": "petersburg",
- "updatedAt": "2026-12-20T15:24:19+00:00",
+ "updatedAt": "2026-12-20T15:24:56+00:00",
  "applicationUrl": "https://apply.weimark.com/rental/hrmuvfuu",
- "units": []
+ "units": [
+  {
+   "unit": "132B",
+   "beds": 2,
+   "baths": 2.0,
+   "sqft": 950,
+   "rent": 1244.0,
+   "floorplan": "Pe-2x2 RH",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available"
+  },
+  {
+   "unit": "132D",
+   "beds": 2,
+   "baths": 2.0,
+   "sqft": 950,
+   "rent": 1169.0,
+   "floorplan": "Pe-2x2",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available"
+  },
+  {
+   "unit": "134D",
+   "beds": 2,
+   "baths": 2.0,
+   "sqft": 950,
+   "rent": 1169.0,
+   "floorplan": "Pe-2x2",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available"
+  },
+  {
+   "unit": "138A",
+   "beds": 2,
+   "baths": 2.0,
+   "sqft": 950,
+   "rent": 1169.0,
+   "floorplan": "Pe-2x2",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available"
+  },
+  {
+   "unit": "138D",
+   "beds": 2,
+   "baths": 2.0,
+   "sqft": 950,
+   "rent": 1244.0,
+   "floorplan": "Pe-2x2 RH",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available"
+  },
+  {
+   "unit": "140B",
+   "beds": 2,
+   "baths": 2.0,
+   "sqft": 950,
+   "rent": 1244.0,
+   "floorplan": "Pe-2x2 RH",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available"
+  },
+  {
+   "unit": "140D",
+   "beds": 2,
+   "baths": 2.0,
+   "sqft": 950,
+   "rent": 1169.0,
+   "floorplan": "Pe-2x2",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available"
+  },
+  {
+   "unit": "209D",
+   "beds": 2,
+   "baths": 2.0,
+   "sqft": 950,
+   "rent": 1169.0,
+   "floorplan": "Pe-2x2",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available"
+  },
+  {
+   "unit": "210A",
+   "beds": 3,
+   "baths": 2.0,
+   "sqft": 1176,
+   "rent": 1269.0,
+   "floorplan": "Pe-3x2",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available"
+  },
+  {
+   "unit": "212B",
+   "beds": 2,
+   "baths": 2.0,
+   "sqft": 1000,
+   "rent": 1169.0,
+   "floorplan": "Pe-2x2",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available"
+  },
+  {
+   "unit": "216B",
+   "beds": 2,
+   "baths": 2.0,
+   "sqft": 950,
+   "rent": 1244.0,
+   "floorplan": "Pe-2x2 RH",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available"
+  },
+  {
+   "unit": "216D",
+   "beds": 2,
+   "baths": 2.0,
+   "sqft": 950,
+   "rent": 1244.0,
+   "floorplan": "Pe-2x2 RH",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available"
+  },
+  {
+   "unit": "217C",
+   "beds": 2,
+   "baths": 2.0,
+   "sqft": 950,
+   "rent": 1244.0,
+   "floorplan": "Pe-2x2 RH",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available"
+  },
+  {
+   "unit": "218A",
+   "beds": 2,
+   "baths": 2.0,
+   "sqft": 950,
+   "rent": 1169.0,
+   "floorplan": "Pe-2x2",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available"
+  },
+  {
+   "unit": "218C",
+   "beds": 2,
+   "baths": 2.0,
+   "sqft": 950,
+   "rent": 1244.0,
+   "floorplan": "Pe-2x2 RH",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available"
+  },
+  {
+   "unit": "218D",
+   "beds": 2,
+   "baths": 2.0,
+   "sqft": 950,
+   "rent": 1244.0,
+   "floorplan": "Pe-2x2 RH",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available"
+  },
+  {
+   "unit": "219B",
+   "beds": 2,
+   "baths": 2.0,
+   "sqft": 950,
+   "rent": 1169.0,
+   "floorplan": "Pe-2x2",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available"
+  },
+  {
+   "unit": "219C",
+   "beds": 2,
+   "baths": 2.0,
+   "sqft": 950,
+   "rent": 1244.0,
+   "floorplan": "Pe-2x2 RH",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available"
+  },
+  {
+   "unit": "219D",
+   "beds": 2,
+   "baths": 2.0,
+   "sqft": 950,
+   "rent": 1244.0,
+   "floorplan": "Pe-2x2 RH",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available"
+  },
+  {
+   "unit": "221A",
+   "beds": 2,
+   "baths": 2.0,
+   "sqft": 950,
+   "rent": 1244.0,
+   "floorplan": "Pe-2x2 RH",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available"
+  },
+  {
+   "unit": "223B",
+   "beds": 2,
+   "baths": 2.0,
+   "sqft": 950,
+   "rent": 1169.0,
+   "floorplan": "Pe-2x2",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available"
+  },
+  {
+   "unit": "223C",
+   "beds": 2,
+   "baths": 2.0,
+   "sqft": 950,
+   "rent": 1169.0,
+   "floorplan": "Pe-2x2",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available"
+  },
+  {
+   "unit": "223D",
+   "beds": 2,
+   "baths": 2.0,
+   "sqft": 950,
+   "rent": 1244.0,
+   "floorplan": "Pe-2x2 RH",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available"
+  }
+ ]
 }

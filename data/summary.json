@@ -1,0 +1,32 @@
+{
+ "updatedAt": "2026-12-20T15:24:56+00:00",
+ "properties": {
+  "avalon": {
+   "unitsInRentManager": 121,
+   "vacant": 43,
+   "listed": 43,
+   "listedWithRent": 43,
+   "unitsWithPhotos": 0,
+   "floorPlans": [
+    "Al-1x1",
+    "Al-1x1 RH",
+    "Al-2x2",
+    "Al-2x2 RH",
+    "Corp"
+   ]
+  },
+  "petersburg": {
+   "unitsInRentManager": 60,
+   "vacant": 23,
+   "listed": 23,
+   "listedWithRent": 23,
+   "unitsWithPhotos": 0,
+   "floorPlans": [
+    "Pe-2x2",
+    "Pe-2x2 RH",
+    "Pe-3x2",
+    "Pe-3x2 RH"
+   ]
+  }
+ }
+}

@@ -1,137 +1,6 @@
 {
- "checkedAt": "2026-12-20T15:24:19+00:00",
- "probes": {
-  "embeds": {
-   "Addresses": {
-    "fields": {
-     "Address": "str",
-     "AddressID": "int",
-     "AddressTypeID": "int",
-     "City": "str",
-     "IsPrimary": "bool",
-     "ParentID": "int",
-     "ParentType": "str",
-     "PostalCode": "str",
-     "State": "str",
-     "Street": "str",
-     "_list": true
-    },
-    "http": 200
-   },
-   "Amenities": {
-    "fields": {
-     "_list": true
-    },
-    "http": 200
-   },
-   "CurrentLease": {
-    "http": 404
-   },
-   "CurrentMarketRent": {
-    "fields": {
-     "Amount": "float",
-     "Comment": "str",
-     "CreateDate": "str",
-     "CreateUserID": "int",
-     "MarketRentID": "int",
-     "UnitID": "int",
-     "UpdateDate": "str",
-     "UpdateUserID": "int"
-    },
-    "http": 200
-   },
-   "CurrentOccupancyStatus": {
-    "fields": {
-     "ExpectedMoveOutDate": "str",
-     "OccupancyType": "str",
-     "StartDate": "str",
-     "TenantID": "int",
-     "UnitID": "int"
-    },
-    "http": 200
-   },
-   "CurrentUnitStatus": {
-    "fields": {},
-    "http": 200
-   },
-   "Images": {
-    "fields": {
-     "_list": true
-    },
-    "http": 200
-   },
-   "IsVacant": {
-    "fields": "bool",
-    "http": 200
-   },
-   "Leases": {
-    "fields": {
-     "_list": true
-    },
-    "http": 200
-   },
-   "MarketRents": {
-    "http": 404
-   },
-   "UnitImages": {
-    "http": 404
-   },
-   "UnitStatuses": {
-    "fields": {
-     "_list": true
-    },
-    "http": 200
-   },
-   "UnitType.MarketRents": {
-    "http": 404
-   }
-  },
-  "resources": {
-   "MarketRents": {
-    "fields": {
-     "Amount": "float",
-     "Comment": "str",
-     "CreateDate": "str",
-     "CreateUserID": "int",
-     "MarketRentID": "int",
-     "UnitID": "int",
-     "UpdateDate": "str",
-     "UpdateUserID": "int"
-    },
-    "http": 200
-   },
-   "UnitStatusTypes": {
-    "fields": {
-     "Description": "str",
-     "IsSystem": "bool",
-     "IsVacant": "bool",
-     "Name": "str",
-     "UnitStatusTypeID": "int"
-    },
-    "http": 200
-   },
-   "UnitStatuses": {
-    "http": 404
-   },
-   "UnitTypes": {
-    "fields": {
-     "Bathrooms": "float",
-     "Bedrooms": "int",
-     "Comment": "str",
-     "CreateDate": "str",
-     "CreateUserID": "int",
-     "Name": "str",
-     "UnitTypeID": "int",
-     "UpdateDate": "str",
-     "UpdateUserID": "int"
-    },
-    "http": 200
-   },
-   "Vacancies": {
-    "http": 404
-   }
-  }
- },
+ "checkedAt": "2026-12-20T15:24:56+00:00",
+ "probes": null,
  "propertyNames": [
   "Avalon Apartments",
   "Kapstone Property Group",
@@ -144,7 +13,21 @@
   "Comment": "str",
   "CreateDate": "str",
   "CreateUserID": "int",
+  "CurrentMarketRent": {
+   "Amount": "float",
+   "Comment": "str",
+   "CreateDate": "str",
+   "CreateUserID": "int",
+   "MarketRentID": "int",
+   "UnitID": "int",
+   "UpdateDate": "str",
+   "UpdateUserID": "int"
+  },
+  "Images": {
+   "_list": true
+  },
   "IsLicensed": "bool",
+  "IsVacant": "bool",
   "Name": "str",
   "PropertyID": "int",
   "STRMarketingDescription": "str",
