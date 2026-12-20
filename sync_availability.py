@@ -87,6 +87,32 @@ def field_names(rows) -> dict:
     return out
 
 
+PROBE_EMBEDS = ["MarketRents", "CurrentMarketRent", "UnitStatuses", "CurrentUnitStatus",
+                "CurrentOccupancyStatus", "IsVacant", "Leases", "CurrentLease", "Images",
+                "UnitImages", "Amenities", "Addresses", "UnitType.MarketRents"]
+PROBE_RESOURCES = ["MarketRents", "UnitStatuses", "UnitStatusTypes", "UnitTypes", "Vacancies"]
+
+
+def probe(s: requests.Session) -> dict:
+    """Which optional unit data this login can read: HTTP result and field names only."""
+    out = {"embeds": {}, "resources": {}}
+    for e in PROBE_EMBEDS:
+        r = s.get(f"{BASE}/Units", params={"embeds": e, "pageSize": 20, "pageNumber": 1}, timeout=60)
+        entry = {"http": r.status_code}
+        if r.status_code == 200 and r.text.strip():
+            names = field_names(r.json())
+            key = e.split(".")[0]
+            entry["fields"] = names.get(key) if key in names else sorted(names)
+        out["embeds"][e] = entry
+    for res in PROBE_RESOURCES:
+        r = s.get(f"{BASE}/{res}", params={"pageSize": 20, "pageNumber": 1}, timeout=60)
+        entry = {"http": r.status_code}
+        if r.status_code == 200 and r.text.strip():
+            entry["fields"] = field_names(r.json())
+        out["resources"][res] = entry
+    return out
+
+
 def first(d: dict, *keys):
     for k in keys:
         cur = d
@@ -126,6 +152,7 @@ def main() -> None:
         if units is None:
             print(f"Units with embeds not readable ({err}); reading plain units.")
             units = get_all(s, "Units")
+        probes = probe(s) if CONFIG.get("probe") else None
     finally:
         sign_out(s)
 
@@ -134,6 +161,7 @@ def main() -> None:
         "unitCount": len(units),
         "unitFields": field_names(units),
         "propertyNames": sorted(p.get("Name", "") for p in props),
+        "probes": probes,
     }, indent=1, sort_keys=True))
 
     now = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
