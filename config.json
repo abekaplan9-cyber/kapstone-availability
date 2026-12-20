@@ -41,5 +41,8 @@
       "application_url": "https://apply.weimark.com/rental/hrmuvfuu"
     }
   },
-  "probe": false
+  "probe": false,
+  "exclude_unit_types": [
+    "Corp"
+  ]
 }

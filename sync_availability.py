@@ -123,10 +123,20 @@ def first(d: dict, *keys):
     return None
 
 
+def plan_label(beds, baths) -> str | None:
+    """Public floor plan name from bedrooms and bathrooms, not Rent Manager's internal code."""
+    if beds is None:
+        return None
+    b = f"{int(baths) if float(baths).is_integer() else baths}" if baths is not None else None
+    return f"{beds} Bed" + (f" / {b} Bath" if b else "")
+
+
 def to_unit(u: dict, mapping: dict) -> dict | None:
     """Turn a Rent Manager unit into the website's unit format, or None if not available."""
     vac = first(u, *mapping["vacant"])
     if vac is not True:
+        return None
+    if str(first(u, "UnitType.Name") or "") in CONFIG.get("exclude_unit_types", []):
         return None
     avail = first(u, *mapping["available_date"])
     return {
@@ -135,7 +145,7 @@ def to_unit(u: dict, mapping: dict) -> dict | None:
         "baths": first(u, *mapping["baths"]),
         "sqft": first(u, *mapping["sqft"]),
         "rent": first(u, *mapping["rent"]),
-        "floorplan": first(u, *mapping["floorplan"]),
+        "floorplan": plan_label(first(u, *mapping["beds"]), first(u, *mapping["baths"])),
         "availableDate": (str(avail)[:10] if avail else None),
         "marketable": True,
         "status": "available",
