@@ -1,7 +1,7 @@
 {
  "status": "live",
  "property": "petersburg",
- "updatedAt": "2026-12-20T15:59:59+00:00",
+ "updatedAt": "2026-12-20T16:04:05+00:00",
  "applicationUrl": "https://apply.weimark.com/rental/hrmuvfuu",
  "units": [
   {
@@ -123,6 +123,18 @@
    "marketable": true,
    "status": "available",
    "group": 1
+  },
+  {
+   "unit": "210A",
+   "beds": 3,
+   "baths": 2.0,
+   "sqft": 1176,
+   "rent": 1269.0,
+   "floorplan": "3 Bedroom",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available",
+   "group": 2
   }
  ]
 }
