@@ -1,118 +1,20 @@
 {
  "status": "live",
  "property": "avalon",
- "updatedAt": "2026-12-20T15:59:00+00:00",
+ "updatedAt": "2026-12-20T15:59:59+00:00",
  "applicationUrl": "https://apply.weimark.com/rental/ztqsulle",
  "units": [
-  {
-   "unit": "8002",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 985,
-   "rent": 1279.0,
-   "floorplan": "2 Bed / 2 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "8007",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 985,
-   "rent": 1354.0,
-   "floorplan": "2 Bed / 2 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "8008",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 985,
-   "rent": 1279.0,
-   "floorplan": "2 Bed / 2 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "8201",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 985,
-   "rent": 1279.0,
-   "floorplan": "2 Bed / 2 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "8208",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 985,
-   "rent": 1279.0,
-   "floorplan": "2 Bed / 2 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "8301",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 985,
-   "rent": 1279.0,
-   "floorplan": "2 Bed / 2 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "8307",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 985,
-   "rent": 1354.0,
-   "floorplan": "2 Bed / 2 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "8401",
-   "beds": 1,
-   "baths": 1.0,
-   "sqft": 690,
-   "rent": 1124.0,
-   "floorplan": "1 Bed / 1 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "8402",
-   "beds": 1,
-   "baths": 1.0,
-   "sqft": 690,
-   "rent": 1124.0,
-   "floorplan": "1 Bed / 1 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
   {
    "unit": "8404",
    "beds": 1,
    "baths": 1.0,
    "sqft": 690,
    "rent": 1049.0,
-   "floorplan": "1 Bed / 1 Bath",
+   "floorplan": "1 Bedroom",
    "availableDate": null,
    "marketable": true,
-   "status": "available"
+   "status": "available",
+   "group": 0
   },
   {
    "unit": "8408",
@@ -120,32 +22,11 @@
    "baths": 1.0,
    "sqft": 690,
    "rent": 1049.0,
-   "floorplan": "1 Bed / 1 Bath",
+   "floorplan": "1 Bedroom",
    "availableDate": null,
    "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "8503",
-   "beds": 1,
-   "baths": 1.0,
-   "sqft": 690,
-   "rent": 1124.0,
-   "floorplan": "1 Bed / 1 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "8504",
-   "beds": 1,
-   "baths": 1.0,
-   "sqft": 690,
-   "rent": 1124.0,
-   "floorplan": "1 Bed / 1 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
+   "status": "available",
+   "group": 0
   },
   {
    "unit": "8506",
@@ -153,43 +34,11 @@
    "baths": 1.0,
    "sqft": 690,
    "rent": 1049.0,
-   "floorplan": "1 Bed / 1 Bath",
+   "floorplan": "1 Bedroom",
    "availableDate": null,
    "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "8602",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 985,
-   "rent": 1354.0,
-   "floorplan": "2 Bed / 2 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "8604",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 985,
-   "rent": 1354.0,
-   "floorplan": "2 Bed / 2 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "8701",
-   "beds": 1,
-   "baths": 1.0,
-   "sqft": 690,
-   "rent": 1124.0,
-   "floorplan": "1 Bed / 1 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
+   "status": "available",
+   "group": 0
   },
   {
    "unit": "8801",
@@ -197,10 +46,11 @@
    "baths": 1.0,
    "sqft": 690,
    "rent": 1049.0,
-   "floorplan": "1 Bed / 1 Bath",
+   "floorplan": "1 Bedroom",
    "availableDate": null,
    "marketable": true,
-   "status": "available"
+   "status": "available",
+   "group": 0
   },
   {
    "unit": "8803",
@@ -208,10 +58,179 @@
    "baths": 1.0,
    "sqft": 690,
    "rent": 1049.0,
-   "floorplan": "1 Bed / 1 Bath",
+   "floorplan": "1 Bedroom",
    "availableDate": null,
    "marketable": true,
-   "status": "available"
+   "status": "available",
+   "group": 0
+  },
+  {
+   "unit": "8401",
+   "beds": 1,
+   "baths": 1.0,
+   "sqft": 690,
+   "rent": 1124.0,
+   "floorplan": "1 Bedroom Renovated",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available",
+   "group": 1
+  },
+  {
+   "unit": "8402",
+   "beds": 1,
+   "baths": 1.0,
+   "sqft": 690,
+   "rent": 1124.0,
+   "floorplan": "1 Bedroom Renovated",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available",
+   "group": 1
+  },
+  {
+   "unit": "8503",
+   "beds": 1,
+   "baths": 1.0,
+   "sqft": 690,
+   "rent": 1124.0,
+   "floorplan": "1 Bedroom Renovated",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available",
+   "group": 1
+  },
+  {
+   "unit": "8504",
+   "beds": 1,
+   "baths": 1.0,
+   "sqft": 690,
+   "rent": 1124.0,
+   "floorplan": "1 Bedroom Renovated",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available",
+   "group": 1
+  },
+  {
+   "unit": "8701",
+   "beds": 1,
+   "baths": 1.0,
+   "sqft": 690,
+   "rent": 1124.0,
+   "floorplan": "1 Bedroom Renovated",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available",
+   "group": 1
+  },
+  {
+   "unit": "8002",
+   "beds": 2,
+   "baths": 2.0,
+   "sqft": 985,
+   "rent": 1279.0,
+   "floorplan": "2 Bedroom",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available",
+   "group": 2
+  },
+  {
+   "unit": "8008",
+   "beds": 2,
+   "baths": 2.0,
+   "sqft": 985,
+   "rent": 1279.0,
+   "floorplan": "2 Bedroom",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available",
+   "group": 2
+  },
+  {
+   "unit": "8201",
+   "beds": 2,
+   "baths": 2.0,
+   "sqft": 985,
+   "rent": 1279.0,
+   "floorplan": "2 Bedroom",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available",
+   "group": 2
+  },
+  {
+   "unit": "8208",
+   "beds": 2,
+   "baths": 2.0,
+   "sqft": 985,
+   "rent": 1279.0,
+   "floorplan": "2 Bedroom",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available",
+   "group": 2
+  },
+  {
+   "unit": "8301",
+   "beds": 2,
+   "baths": 2.0,
+   "sqft": 985,
+   "rent": 1279.0,
+   "floorplan": "2 Bedroom",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available",
+   "group": 2
+  },
+  {
+   "unit": "8007",
+   "beds": 2,
+   "baths": 2.0,
+   "sqft": 985,
+   "rent": 1354.0,
+   "floorplan": "2 Bedroom Renovated",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available",
+   "group": 3
+  },
+  {
+   "unit": "8307",
+   "beds": 2,
+   "baths": 2.0,
+   "sqft": 985,
+   "rent": 1354.0,
+   "floorplan": "2 Bedroom Renovated",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available",
+   "group": 3
+  },
+  {
+   "unit": "8602",
+   "beds": 2,
+   "baths": 2.0,
+   "sqft": 985,
+   "rent": 1354.0,
+   "floorplan": "2 Bedroom Renovated",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available",
+   "group": 3
+  },
+  {
+   "unit": "8604",
+   "beds": 2,
+   "baths": 2.0,
+   "sqft": 985,
+   "rent": 1354.0,
+   "floorplan": "2 Bedroom Renovated",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available",
+   "group": 3
   },
   {
    "unit": "8906",
@@ -219,10 +238,11 @@
    "baths": 2.0,
    "sqft": 985,
    "rent": 1354.0,
-   "floorplan": "2 Bed / 2 Bath",
+   "floorplan": "2 Bedroom Renovated",
    "availableDate": null,
    "marketable": true,
-   "status": "available"
+   "status": "available",
+   "group": 3
   }
  ]
 }

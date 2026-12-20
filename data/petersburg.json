@@ -1,30 +1,20 @@
 {
  "status": "live",
  "property": "petersburg",
- "updatedAt": "2026-12-20T15:59:00+00:00",
+ "updatedAt": "2026-12-20T15:59:59+00:00",
  "applicationUrl": "https://apply.weimark.com/rental/hrmuvfuu",
  "units": [
-  {
-   "unit": "132B",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 950,
-   "rent": 1244.0,
-   "floorplan": "2 Bed / 2 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
   {
    "unit": "132D",
    "beds": 2,
    "baths": 2.0,
    "sqft": 950,
    "rent": 1169.0,
-   "floorplan": "2 Bed / 2 Bath",
+   "floorplan": "2 Bedroom",
    "availableDate": null,
    "marketable": true,
-   "status": "available"
+   "status": "available",
+   "group": 0
   },
   {
    "unit": "134D",
@@ -32,10 +22,11 @@
    "baths": 2.0,
    "sqft": 950,
    "rent": 1169.0,
-   "floorplan": "2 Bed / 2 Bath",
+   "floorplan": "2 Bedroom",
    "availableDate": null,
    "marketable": true,
-   "status": "available"
+   "status": "available",
+   "group": 0
   },
   {
    "unit": "138A",
@@ -43,32 +34,11 @@
    "baths": 2.0,
    "sqft": 950,
    "rent": 1169.0,
-   "floorplan": "2 Bed / 2 Bath",
+   "floorplan": "2 Bedroom",
    "availableDate": null,
    "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "138D",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 950,
-   "rent": 1244.0,
-   "floorplan": "2 Bed / 2 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "140B",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 950,
-   "rent": 1244.0,
-   "floorplan": "2 Bed / 2 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
+   "status": "available",
+   "group": 0
   },
   {
    "unit": "140D",
@@ -76,10 +46,11 @@
    "baths": 2.0,
    "sqft": 950,
    "rent": 1169.0,
-   "floorplan": "2 Bed / 2 Bath",
+   "floorplan": "2 Bedroom",
    "availableDate": null,
    "marketable": true,
-   "status": "available"
+   "status": "available",
+   "group": 0
   },
   {
    "unit": "209D",
@@ -87,21 +58,47 @@
    "baths": 2.0,
    "sqft": 950,
    "rent": 1169.0,
-   "floorplan": "2 Bed / 2 Bath",
+   "floorplan": "2 Bedroom",
    "availableDate": null,
    "marketable": true,
-   "status": "available"
+   "status": "available",
+   "group": 0
   },
   {
-   "unit": "210A",
-   "beds": 3,
+   "unit": "132B",
+   "beds": 2,
    "baths": 2.0,
-   "sqft": 1176,
-   "rent": 1269.0,
-   "floorplan": "3 Bed / 2 Bath",
+   "sqft": 950,
+   "rent": 1244.0,
+   "floorplan": "2 Bedroom Renovated",
    "availableDate": null,
    "marketable": true,
-   "status": "available"
+   "status": "available",
+   "group": 1
+  },
+  {
+   "unit": "138D",
+   "beds": 2,
+   "baths": 2.0,
+   "sqft": 950,
+   "rent": 1244.0,
+   "floorplan": "2 Bedroom Renovated",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available",
+   "group": 1
+  },
+  {
+   "unit": "140B",
+   "beds": 2,
+   "baths": 2.0,
+   "sqft": 950,
+   "rent": 1244.0,
+   "floorplan": "2 Bedroom Renovated",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available",
+   "group": 1
   },
   {
    "unit": "216B",
@@ -109,10 +106,11 @@
    "baths": 2.0,
    "sqft": 950,
    "rent": 1244.0,
-   "floorplan": "2 Bed / 2 Bath",
+   "floorplan": "2 Bedroom Renovated",
    "availableDate": null,
    "marketable": true,
-   "status": "available"
+   "status": "available",
+   "group": 1
   },
   {
    "unit": "216D",
@@ -120,10 +118,11 @@
    "baths": 2.0,
    "sqft": 950,
    "rent": 1244.0,
-   "floorplan": "2 Bed / 2 Bath",
+   "floorplan": "2 Bedroom Renovated",
    "availableDate": null,
    "marketable": true,
-   "status": "available"
+   "status": "available",
+   "group": 1
   }
  ]
 }

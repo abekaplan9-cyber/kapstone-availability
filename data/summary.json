@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T15:59:00+00:00",
+ "updatedAt": "2026-12-20T15:59:59+00:00",
  "properties": {
   "avalon": {
    "unitsInRentManager": 121,
@@ -18,8 +18,8 @@
   "petersburg": {
    "unitsInRentManager": 60,
    "vacant": 23,
-   "listed": 11,
-   "listedWithRent": 11,
+   "listed": 10,
+   "listedWithRent": 10,
    "unitsWithPhotos": 0,
    "floorPlans": [
     "Pe-2x2",
