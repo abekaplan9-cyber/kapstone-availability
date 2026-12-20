@@ -1,0 +1,37 @@
+{
+ "checkedAt": "2026-12-20T15:23:44+00:00",
+ "propertyNames": [
+  "Avalon Apartments",
+  "Kapstone Property Group",
+  "Petersburg Square"
+ ],
+ "unitCount": 181,
+ "unitFields": {
+  "Bathrooms": "float",
+  "Bedrooms": "int",
+  "Comment": "str",
+  "CreateDate": "str",
+  "CreateUserID": "int",
+  "IsLicensed": "bool",
+  "Name": "str",
+  "PropertyID": "int",
+  "STRMarketingDescription": "str",
+  "SortOrder": "int",
+  "SquareFootage": "int",
+  "UnitID": "int",
+  "UnitType": {
+   "Bathrooms": "float",
+   "Bedrooms": "int",
+   "Comment": "str",
+   "CreateDate": "str",
+   "CreateUserID": "int",
+   "Name": "str",
+   "UnitTypeID": "int",
+   "UpdateDate": "str",
+   "UpdateUserID": "int"
+  },
+  "UnitTypeID": "int",
+  "UpdateDate": "str",
+  "UpdateUserID": "int"
+ }
+}
