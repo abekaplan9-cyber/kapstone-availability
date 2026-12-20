@@ -1,7 +1,7 @@
 {
  "status": "live",
  "property": "avalon",
- "updatedAt": "2026-12-20T15:24:56+00:00",
+ "updatedAt": "2026-12-20T15:25:31+00:00",
  "applicationUrl": "https://apply.weimark.com/rental/ztqsulle",
  "units": [
   {
@@ -10,7 +10,7 @@
    "baths": 2.0,
    "sqft": 985,
    "rent": 1279.0,
-   "floorplan": "Al-2x2",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -21,7 +21,7 @@
    "baths": 2.0,
    "sqft": 985,
    "rent": 1354.0,
-   "floorplan": "Al-2x2 RH",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -32,7 +32,7 @@
    "baths": 2.0,
    "sqft": 985,
    "rent": 1279.0,
-   "floorplan": "Al-2x2",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -43,7 +43,7 @@
    "baths": 2.0,
    "sqft": 985,
    "rent": 1279.0,
-   "floorplan": "Al-2x2",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -54,7 +54,7 @@
    "baths": 2.0,
    "sqft": 985,
    "rent": 1279.0,
-   "floorplan": "Al-2x2",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -65,7 +65,7 @@
    "baths": 2.0,
    "sqft": 985,
    "rent": 1279.0,
-   "floorplan": "Al-2x2",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -76,7 +76,7 @@
    "baths": 2.0,
    "sqft": 985,
    "rent": 1279.0,
-   "floorplan": "Al-2x2",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -87,7 +87,7 @@
    "baths": 2.0,
    "sqft": 985,
    "rent": 1279.0,
-   "floorplan": "Al-2x2",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -98,7 +98,7 @@
    "baths": 2.0,
    "sqft": 985,
    "rent": 1354.0,
-   "floorplan": "Al-2x2 RH",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -109,7 +109,7 @@
    "baths": 1.0,
    "sqft": 690,
    "rent": 1124.0,
-   "floorplan": "Al-1x1 RH",
+   "floorplan": "1 Bed / 1 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -120,7 +120,7 @@
    "baths": 1.0,
    "sqft": 690,
    "rent": 1124.0,
-   "floorplan": "Al-1x1 RH",
+   "floorplan": "1 Bed / 1 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -131,7 +131,7 @@
    "baths": 1.0,
    "sqft": 690,
    "rent": 1049.0,
-   "floorplan": "Al-1x1",
+   "floorplan": "1 Bed / 1 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -142,7 +142,7 @@
    "baths": 1.0,
    "sqft": 690,
    "rent": 1049.0,
-   "floorplan": "Al-1x1",
+   "floorplan": "1 Bed / 1 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -153,7 +153,7 @@
    "baths": 1.0,
    "sqft": 690,
    "rent": 1124.0,
-   "floorplan": "Al-1x1 RH",
+   "floorplan": "1 Bed / 1 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -164,7 +164,7 @@
    "baths": 1.0,
    "sqft": 690,
    "rent": 1124.0,
-   "floorplan": "Al-1x1 RH",
+   "floorplan": "1 Bed / 1 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -175,7 +175,7 @@
    "baths": 1.0,
    "sqft": 690,
    "rent": 1049.0,
-   "floorplan": "Al-1x1",
+   "floorplan": "1 Bed / 1 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -186,7 +186,7 @@
    "baths": 2.0,
    "sqft": 985,
    "rent": 1354.0,
-   "floorplan": "Al-2x2 RH",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -197,7 +197,7 @@
    "baths": 2.0,
    "sqft": 985,
    "rent": 1354.0,
-   "floorplan": "Al-2x2 RH",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -208,7 +208,7 @@
    "baths": 2.0,
    "sqft": 985,
    "rent": 1279.0,
-   "floorplan": "Al-2x2",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -219,7 +219,7 @@
    "baths": 2.0,
    "sqft": 985,
    "rent": 1279.0,
-   "floorplan": "Al-2x2",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -230,7 +230,7 @@
    "baths": 1.0,
    "sqft": 690,
    "rent": 1124.0,
-   "floorplan": "Al-1x1 RH",
+   "floorplan": "1 Bed / 1 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -241,7 +241,7 @@
    "baths": 1.0,
    "sqft": 690,
    "rent": 1124.0,
-   "floorplan": "Al-1x1 RH",
+   "floorplan": "1 Bed / 1 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -252,7 +252,7 @@
    "baths": 1.0,
    "sqft": 690,
    "rent": 1049.0,
-   "floorplan": "Al-1x1",
+   "floorplan": "1 Bed / 1 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -263,7 +263,7 @@
    "baths": 1.0,
    "sqft": 690,
    "rent": 1049.0,
-   "floorplan": "Al-1x1",
+   "floorplan": "1 Bed / 1 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -274,7 +274,7 @@
    "baths": 1.0,
    "sqft": 690,
    "rent": 1049.0,
-   "floorplan": "Al-1x1",
+   "floorplan": "1 Bed / 1 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -285,7 +285,7 @@
    "baths": 2.0,
    "sqft": 985,
    "rent": 1279.0,
-   "floorplan": "Al-2x2",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -296,7 +296,7 @@
    "baths": 2.0,
    "sqft": 985,
    "rent": 1354.0,
-   "floorplan": "Al-2x2 RH",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -307,7 +307,7 @@
    "baths": 2.0,
    "sqft": 985,
    "rent": 1279.0,
-   "floorplan": "Al-2x2",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -318,7 +318,7 @@
    "baths": 2.0,
    "sqft": 985,
    "rent": 1279.0,
-   "floorplan": "Al-2x2",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -329,7 +329,7 @@
    "baths": 2.0,
    "sqft": 985,
    "rent": 1354.0,
-   "floorplan": "Al-2x2 RH",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -340,7 +340,7 @@
    "baths": 2.0,
    "sqft": 985,
    "rent": 1354.0,
-   "floorplan": "Al-2x2 RH",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -351,7 +351,7 @@
    "baths": 2.0,
    "sqft": 985,
    "rent": 1279.0,
-   "floorplan": "Al-2x2",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -362,7 +362,7 @@
    "baths": 2.0,
    "sqft": 985,
    "rent": 1354.0,
-   "floorplan": "Al-2x2 RH",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -373,7 +373,7 @@
    "baths": 2.0,
    "sqft": 985,
    "rent": 1279.0,
-   "floorplan": "Al-2x2",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -384,7 +384,7 @@
    "baths": 2.0,
    "sqft": 985,
    "rent": 1354.0,
-   "floorplan": "Al-2x2 RH",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -395,7 +395,7 @@
    "baths": 1.0,
    "sqft": 690,
    "rent": 1049.0,
-   "floorplan": "Al-1x1",
+   "floorplan": "1 Bed / 1 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -406,7 +406,7 @@
    "baths": 1.0,
    "sqft": 690,
    "rent": 1124.0,
-   "floorplan": "Al-1x1 RH",
+   "floorplan": "1 Bed / 1 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -417,7 +417,7 @@
    "baths": 2.0,
    "sqft": 985,
    "rent": 1354.0,
-   "floorplan": "Al-2x2 RH",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -428,18 +428,7 @@
    "baths": 2.0,
    "sqft": 985,
    "rent": 1354.0,
-   "floorplan": "Al-2x2 RH",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "9309A",
-   "beds": null,
-   "baths": null,
-   "sqft": null,
-   "rent": 1049.0,
-   "floorplan": "Corp",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -450,7 +439,7 @@
    "baths": 1.0,
    "sqft": 690,
    "rent": 1049.0,
-   "floorplan": "Al-1x1",
+   "floorplan": "1 Bed / 1 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -461,7 +450,7 @@
    "baths": 1.0,
    "sqft": 690,
    "rent": 1124.0,
-   "floorplan": "Al-1x1 RH",
+   "floorplan": "1 Bed / 1 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -472,7 +461,7 @@
    "baths": 1.0,
    "sqft": 690,
    "rent": 1049.0,
-   "floorplan": "Al-1x1",
+   "floorplan": "1 Bed / 1 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"

@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-20T15:24:56+00:00",
+ "updatedAt": "2026-12-20T15:25:31+00:00",
  "properties": {
   "avalon": {
    "unitsInRentManager": 121,
    "vacant": 43,
-   "listed": 43,
-   "listedWithRent": 43,
+   "listed": 42,
+   "listedWithRent": 42,
    "unitsWithPhotos": 0,
    "floorPlans": [
     "Al-1x1",

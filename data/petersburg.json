@@ -1,7 +1,7 @@
 {
  "status": "live",
  "property": "petersburg",
- "updatedAt": "2026-12-20T15:24:56+00:00",
+ "updatedAt": "2026-12-20T15:25:31+00:00",
  "applicationUrl": "https://apply.weimark.com/rental/hrmuvfuu",
  "units": [
   {
@@ -10,7 +10,7 @@
    "baths": 2.0,
    "sqft": 950,
    "rent": 1244.0,
-   "floorplan": "Pe-2x2 RH",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -21,7 +21,7 @@
    "baths": 2.0,
    "sqft": 950,
    "rent": 1169.0,
-   "floorplan": "Pe-2x2",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -32,7 +32,7 @@
    "baths": 2.0,
    "sqft": 950,
    "rent": 1169.0,
-   "floorplan": "Pe-2x2",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -43,7 +43,7 @@
    "baths": 2.0,
    "sqft": 950,
    "rent": 1169.0,
-   "floorplan": "Pe-2x2",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -54,7 +54,7 @@
    "baths": 2.0,
    "sqft": 950,
    "rent": 1244.0,
-   "floorplan": "Pe-2x2 RH",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -65,7 +65,7 @@
    "baths": 2.0,
    "sqft": 950,
    "rent": 1244.0,
-   "floorplan": "Pe-2x2 RH",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -76,7 +76,7 @@
    "baths": 2.0,
    "sqft": 950,
    "rent": 1169.0,
-   "floorplan": "Pe-2x2",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -87,7 +87,7 @@
    "baths": 2.0,
    "sqft": 950,
    "rent": 1169.0,
-   "floorplan": "Pe-2x2",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -98,7 +98,7 @@
    "baths": 2.0,
    "sqft": 1176,
    "rent": 1269.0,
-   "floorplan": "Pe-3x2",
+   "floorplan": "3 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -109,7 +109,7 @@
    "baths": 2.0,
    "sqft": 1000,
    "rent": 1169.0,
-   "floorplan": "Pe-2x2",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -120,7 +120,7 @@
    "baths": 2.0,
    "sqft": 950,
    "rent": 1244.0,
-   "floorplan": "Pe-2x2 RH",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -131,7 +131,7 @@
    "baths": 2.0,
    "sqft": 950,
    "rent": 1244.0,
-   "floorplan": "Pe-2x2 RH",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -142,7 +142,7 @@
    "baths": 2.0,
    "sqft": 950,
    "rent": 1244.0,
-   "floorplan": "Pe-2x2 RH",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -153,7 +153,7 @@
    "baths": 2.0,
    "sqft": 950,
    "rent": 1169.0,
-   "floorplan": "Pe-2x2",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -164,7 +164,7 @@
    "baths": 2.0,
    "sqft": 950,
    "rent": 1244.0,
-   "floorplan": "Pe-2x2 RH",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -175,7 +175,7 @@
    "baths": 2.0,
    "sqft": 950,
    "rent": 1244.0,
-   "floorplan": "Pe-2x2 RH",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -186,7 +186,7 @@
    "baths": 2.0,
    "sqft": 950,
    "rent": 1169.0,
-   "floorplan": "Pe-2x2",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -197,7 +197,7 @@
    "baths": 2.0,
    "sqft": 950,
    "rent": 1244.0,
-   "floorplan": "Pe-2x2 RH",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -208,7 +208,7 @@
    "baths": 2.0,
    "sqft": 950,
    "rent": 1244.0,
-   "floorplan": "Pe-2x2 RH",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -219,7 +219,7 @@
    "baths": 2.0,
    "sqft": 950,
    "rent": 1244.0,
-   "floorplan": "Pe-2x2 RH",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -230,7 +230,7 @@
    "baths": 2.0,
    "sqft": 950,
    "rent": 1169.0,
-   "floorplan": "Pe-2x2",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -241,7 +241,7 @@
    "baths": 2.0,
    "sqft": 950,
    "rent": 1169.0,
-   "floorplan": "Pe-2x2",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
@@ -252,7 +252,7 @@
    "baths": 2.0,
    "sqft": 950,
    "rent": 1244.0,
-   "floorplan": "Pe-2x2 RH",
+   "floorplan": "2 Bed / 2 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
