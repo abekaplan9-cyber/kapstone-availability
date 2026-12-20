@@ -13,3 +13,4 @@ Petersburg Square websites.
   confirm the mapping in `config.json`. Until `mapping_confirmed` is `true`, the files
   say `"status": "pending"` and the websites show no live listings.
 - Run it now: Actions > Sync availability > Run workflow.
+- At most `max_per_unit_type` (5) vacant units of each Rent Manager unit type are listed per property; as units lease, the next vacant ones fill in on the next run.

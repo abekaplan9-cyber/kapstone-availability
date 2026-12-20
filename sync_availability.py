@@ -181,7 +181,19 @@ def main() -> None:
         pid = by_name.get(site["rm_name"])
         rows = [u for u in units if u.get("PropertyID") == pid]
         live = CONFIG.get("mapping_confirmed") is True and pid is not None
-        listed = [x for x in (to_unit(u, CONFIG["mapping"]) for u in rows) if x] if live else []
+        listed = []
+        if live:
+            per_type: dict = {}
+            cap = CONFIG.get("max_per_unit_type")
+            for u in sorted(rows, key=lambda r: str(r.get("Name"))):
+                x = to_unit(u, CONFIG["mapping"])
+                if not x:
+                    continue
+                t = str(first(u, "UnitType.Name") or "")
+                if cap and per_type.get(t, 0) >= cap:
+                    continue
+                per_type[t] = per_type.get(t, 0) + 1
+                listed.append(x)
         out = {
             "status": "live" if live else "pending",
             "property": slug,

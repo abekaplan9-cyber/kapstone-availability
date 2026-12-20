@@ -44,5 +44,6 @@
   "probe": false,
   "exclude_unit_types": [
     "Corp"
-  ]
+  ],
+  "max_per_unit_type": 5
 }
