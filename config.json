@@ -34,11 +34,22 @@
   "properties": {
     "avalon": {
       "rm_name": "Avalon Apartments",
-      "application_url": "https://apply.weimark.com/rental/ztqsulle"
+      "application_url": "https://apply.weimark.com/rental/ztqsulle",
+      "unit_types": {
+        "Al-1x1": "1 Bedroom",
+        "Al-1x1 RH": "1 Bedroom Renovated",
+        "Al-2x2": "2 Bedroom",
+        "Al-2x2 RH": "2 Bedroom Renovated"
+      }
     },
     "petersburg": {
       "rm_name": "Petersburg Square",
-      "application_url": "https://apply.weimark.com/rental/hrmuvfuu"
+      "application_url": "https://apply.weimark.com/rental/hrmuvfuu",
+      "unit_types": {
+        "Pe-2x2": "2 Bedroom",
+        "Pe-2x2 RH": "2 Bedroom Renovated",
+        "Pe-3x2 RH": "3 Bedroom Renovated"
+      }
     }
   },
   "probe": false,

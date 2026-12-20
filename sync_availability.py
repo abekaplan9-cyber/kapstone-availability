@@ -190,16 +190,22 @@ def main() -> None:
                 if not x:
                     continue
                 t = str(first(u, "UnitType.Name") or "")
+                types = site.get("unit_types")
+                if types is not None and t not in types:
+                    continue
                 if cap and per_type.get(t, 0) >= cap:
                     continue
                 per_type[t] = per_type.get(t, 0) + 1
+                if types is not None:
+                    x["floorplan"] = types[t]
+                    x["group"] = list(types).index(t)
                 listed.append(x)
         out = {
             "status": "live" if live else "pending",
             "property": slug,
             "updatedAt": now,
             "applicationUrl": site["application_url"],
-            "units": sorted(listed, key=lambda x: str(x["unit"])),
+            "units": sorted(listed, key=lambda x: (x.get("group", 0), str(x["unit"]))),
         }
         (DATA / f"{slug}.json").write_text(json.dumps(out, indent=1))
         summary[slug] = {
