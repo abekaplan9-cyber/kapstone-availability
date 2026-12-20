@@ -14,4 +14,4 @@ Petersburg Square websites.
   say `"status": "pending"` and the websites show no live listings.
 - Run it now: Actions > Sync availability > Run workflow.
 - At most `max_per_unit_type` (5) vacant units of each Rent Manager unit type are listed per property; as units lease, the next vacant ones fill in on the next run.
-- Each property lists only the Rent Manager unit types in `config.json` (`unit_types`), shown under the names given there; RH plans are the renovated ones.
+- Every vacant unit type is listed (up to the cap). `unit_types` in `config.json` sets each type's display name and order; RH plans are the renovated ones. The corporate unit type is left out.

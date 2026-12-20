@@ -190,15 +190,17 @@ def main() -> None:
                 if not x:
                     continue
                 t = str(first(u, "UnitType.Name") or "")
-                types = site.get("unit_types")
-                if types is not None and t not in types:
-                    continue
+                types = site.get("unit_types") or {}
                 if cap and per_type.get(t, 0) >= cap:
                     continue
                 per_type[t] = per_type.get(t, 0) + 1
-                if types is not None:
+                if t in types:
                     x["floorplan"] = types[t]
                     x["group"] = list(types).index(t)
+                else:
+                    # A unit type not named in config.json still shows, labeled from its size.
+                    x["floorplan"] = f"{x['beds']} Bedroom" + (" Renovated" if t.endswith(" RH") else "")
+                    x["group"] = len(types)
                 listed.append(x)
         out = {
             "status": "live" if live else "pending",

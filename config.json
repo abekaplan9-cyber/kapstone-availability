@@ -48,6 +48,7 @@
       "unit_types": {
         "Pe-2x2": "2 Bedroom",
         "Pe-2x2 RH": "2 Bedroom Renovated",
+        "Pe-3x2": "3 Bedroom",
         "Pe-3x2 RH": "3 Bedroom Renovated"
       }
     }
