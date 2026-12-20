@@ -1,7 +1,7 @@
 {
  "status": "live",
  "property": "petersburg",
- "updatedAt": "2026-12-20T15:54:42+00:00",
+ "updatedAt": "2026-12-20T15:59:00+00:00",
  "applicationUrl": "https://apply.weimark.com/rental/hrmuvfuu",
  "units": [
   {
@@ -104,17 +104,6 @@
    "status": "available"
   },
   {
-   "unit": "212B",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 1000,
-   "rent": 1169.0,
-   "floorplan": "2 Bed / 2 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
    "unit": "216B",
    "beds": 2,
    "baths": 2.0,
@@ -127,127 +116,6 @@
   },
   {
    "unit": "216D",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 950,
-   "rent": 1244.0,
-   "floorplan": "2 Bed / 2 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "217C",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 950,
-   "rent": 1244.0,
-   "floorplan": "2 Bed / 2 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "218A",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 950,
-   "rent": 1169.0,
-   "floorplan": "2 Bed / 2 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "218C",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 950,
-   "rent": 1244.0,
-   "floorplan": "2 Bed / 2 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "218D",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 950,
-   "rent": 1244.0,
-   "floorplan": "2 Bed / 2 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "219B",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 950,
-   "rent": 1169.0,
-   "floorplan": "2 Bed / 2 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "219C",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 950,
-   "rent": 1244.0,
-   "floorplan": "2 Bed / 2 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "219D",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 950,
-   "rent": 1244.0,
-   "floorplan": "2 Bed / 2 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "221A",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 950,
-   "rent": 1244.0,
-   "floorplan": "2 Bed / 2 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "223B",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 950,
-   "rent": 1169.0,
-   "floorplan": "2 Bed / 2 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "223C",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 950,
-   "rent": 1169.0,
-   "floorplan": "2 Bed / 2 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "223D",
    "beds": 2,
    "baths": 2.0,
    "sqft": 950,

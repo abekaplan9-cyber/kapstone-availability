@@ -1,7 +1,7 @@
 {
  "status": "live",
  "property": "avalon",
- "updatedAt": "2026-12-20T15:54:42+00:00",
+ "updatedAt": "2026-12-20T15:59:00+00:00",
  "applicationUrl": "https://apply.weimark.com/rental/ztqsulle",
  "units": [
   {
@@ -61,28 +61,6 @@
   },
   {
    "unit": "8301",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 985,
-   "rent": 1279.0,
-   "floorplan": "2 Bed / 2 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "8303",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 985,
-   "rent": 1279.0,
-   "floorplan": "2 Bed / 2 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "8306",
    "beds": 2,
    "baths": 2.0,
    "sqft": 985,
@@ -203,40 +181,7 @@
    "status": "available"
   },
   {
-   "unit": "8606",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 985,
-   "rent": 1279.0,
-   "floorplan": "2 Bed / 2 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "8607",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 985,
-   "rent": 1279.0,
-   "floorplan": "2 Bed / 2 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
    "unit": "8701",
-   "beds": 1,
-   "baths": 1.0,
-   "sqft": 690,
-   "rent": 1124.0,
-   "floorplan": "1 Bed / 1 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "8702",
    "beds": 1,
    "baths": 1.0,
    "sqft": 690,
@@ -269,199 +214,12 @@
    "status": "available"
   },
   {
-   "unit": "8806",
-   "beds": 1,
-   "baths": 1.0,
-   "sqft": 690,
-   "rent": 1049.0,
-   "floorplan": "1 Bed / 1 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "8903",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 985,
-   "rent": 1279.0,
-   "floorplan": "2 Bed / 2 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
    "unit": "8906",
    "beds": 2,
    "baths": 2.0,
    "sqft": 985,
    "rent": 1354.0,
    "floorplan": "2 Bed / 2 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "8907",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 985,
-   "rent": 1279.0,
-   "floorplan": "2 Bed / 2 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "8908",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 985,
-   "rent": 1279.0,
-   "floorplan": "2 Bed / 2 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "9001",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 985,
-   "rent": 1354.0,
-   "floorplan": "2 Bed / 2 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "9003",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 985,
-   "rent": 1354.0,
-   "floorplan": "2 Bed / 2 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "9005",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 985,
-   "rent": 1279.0,
-   "floorplan": "2 Bed / 2 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "9008",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 985,
-   "rent": 1354.0,
-   "floorplan": "2 Bed / 2 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "9103",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 985,
-   "rent": 1279.0,
-   "floorplan": "2 Bed / 2 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "9104",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 985,
-   "rent": 1354.0,
-   "floorplan": "2 Bed / 2 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "9202",
-   "beds": 1,
-   "baths": 1.0,
-   "sqft": 690,
-   "rent": 1049.0,
-   "floorplan": "1 Bed / 1 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "9208",
-   "beds": 1,
-   "baths": 1.0,
-   "sqft": 690,
-   "rent": 1124.0,
-   "floorplan": "1 Bed / 1 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "9301",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 985,
-   "rent": 1354.0,
-   "floorplan": "2 Bed / 2 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "9303",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 985,
-   "rent": 1354.0,
-   "floorplan": "2 Bed / 2 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "9403",
-   "beds": 1,
-   "baths": 1.0,
-   "sqft": 690,
-   "rent": 1049.0,
-   "floorplan": "1 Bed / 1 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "9404",
-   "beds": 1,
-   "baths": 1.0,
-   "sqft": 690,
-   "rent": 1124.0,
-   "floorplan": "1 Bed / 1 Bath",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available"
-  },
-  {
-   "unit": "9406",
-   "beds": 1,
-   "baths": 1.0,
-   "sqft": 690,
-   "rent": 1049.0,
-   "floorplan": "1 Bed / 1 Bath",
    "availableDate": null,
    "marketable": true,
    "status": "available"
