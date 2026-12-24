@@ -1,9 +1,21 @@
 {
  "status": "live",
  "property": "avalon",
- "updatedAt": "2026-12-24T19:00:09+00:00",
+ "updatedAt": "2026-12-24T21:50:36+00:00",
  "applicationUrl": "https://apply.weimark.com/rental/ztqsulle",
  "units": [
+  {
+   "unit": "8402",
+   "beds": 1,
+   "baths": 1.0,
+   "sqft": 690,
+   "rent": 1049.0,
+   "floorplan": "1 Bedroom",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available",
+   "group": 0
+  },
   {
    "unit": "8404",
    "beds": 1,
@@ -53,31 +65,7 @@
    "group": 0
   },
   {
-   "unit": "8803",
-   "beds": 1,
-   "baths": 1.0,
-   "sqft": 690,
-   "rent": 1049.0,
-   "floorplan": "1 Bedroom",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available",
-   "group": 0
-  },
-  {
    "unit": "8401",
-   "beds": 1,
-   "baths": 1.0,
-   "sqft": 690,
-   "rent": 1124.0,
-   "floorplan": "1 Bedroom Renovated",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available",
-   "group": 1
-  },
-  {
-   "unit": "8402",
    "beds": 1,
    "baths": 1.0,
    "sqft": 690,
@@ -125,6 +113,18 @@
    "group": 1
   },
   {
+   "unit": "8702",
+   "beds": 1,
+   "baths": 1.0,
+   "sqft": 690,
+   "rent": 1124.0,
+   "floorplan": "1 Bedroom Renovated",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available",
+   "group": 1
+  },
+  {
    "unit": "8002",
    "beds": 2,
    "baths": 2.0,
@@ -161,18 +161,6 @@
    "group": 2
   },
   {
-   "unit": "8208",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 985,
-   "rent": 1279.0,
-   "floorplan": "2 Bedroom",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available",
-   "group": 2
-  },
-  {
    "unit": "8301",
    "beds": 2,
    "baths": 2.0,
@@ -185,7 +173,31 @@
    "group": 2
   },
   {
+   "unit": "8303",
+   "beds": 2,
+   "baths": 2.0,
+   "sqft": 985,
+   "rent": 1279.0,
+   "floorplan": "2 Bedroom",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available",
+   "group": 2
+  },
+  {
    "unit": "8007",
+   "beds": 2,
+   "baths": 2.0,
+   "sqft": 985,
+   "rent": 1354.0,
+   "floorplan": "2 Bedroom Renovated",
+   "availableDate": null,
+   "marketable": true,
+   "status": "available",
+   "group": 3
+  },
+  {
+   "unit": "8208",
    "beds": 2,
    "baths": 2.0,
    "sqft": 985,
@@ -222,18 +234,6 @@
   },
   {
    "unit": "8604",
-   "beds": 2,
-   "baths": 2.0,
-   "sqft": 985,
-   "rent": 1354.0,
-   "floorplan": "2 Bedroom Renovated",
-   "availableDate": null,
-   "marketable": true,
-   "status": "available",
-   "group": 3
-  },
-  {
-   "unit": "8906",
    "beds": 2,
    "baths": 2.0,
    "sqft": 985,
